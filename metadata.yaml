@@ -1,0 +1,27 @@
+name: astrbot_plugin_xiangqi
+display_name: 楚河象棋
+short_desc: QQ 群双人中国象棋：直接输入“车2进3”“马3平4”，自动校验规则，发送手机友好的图片棋盘。
+desc: |
+  两位群友即可在群里下一盘标准中国象棋。直接发送“车2进3”“马3平4”等记谱走棋，机器人自动校验回合、走法、蹩马腿、塞象眼、炮架和将军等规则。棋盘在运行时绘制成固定对齐的图片，不依赖手机字体或等宽空格，并自动 @ 下一位棋手。
+help: |
+  群内：开始象棋 / 加入象棋 / 退出象棋 / 取消象棋 / 棋盘 / 象棋状态
+  直接发：车2进3 / 马3进4 / 马3平4
+  坐标备用：3,10-3,7（列,行 从棋盘上方数起）
+  认输 / 和棋
+version: "1.0.3"
+author: tangclQaQ
+repo: https://github.com/tangclQaQ/astrbot_plugin_xiangqi
+category: entertainment
+social_link: https://github.com/tangclQaQ
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.24.2"
+tags:
+  - 中国象棋
+  - 象棋
+  - QQ群
+  - 棋类
+  - 双人游戏
+  - 群游戏
+  - aiocqhttp
+  - AstrBot

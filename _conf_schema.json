@@ -1,0 +1,8 @@
+{
+  "allow_draw_offer": {
+    "description": "允许发起和棋",
+    "hint": "开启后玩家可发送「和棋」向对手发起和棋请求。",
+    "type": "bool",
+    "default": true
+  }
+}

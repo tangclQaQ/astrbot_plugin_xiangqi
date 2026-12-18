@@ -1,0 +1,19 @@
+[project]
+name = "astrbot_plugin_xiangqi"
+version = "1.0.3"
+description = "楚河象棋：图片棋盘与标准记谱的 QQ 群双人 AstrBot 象棋插件"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "BLE", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = [".."]
